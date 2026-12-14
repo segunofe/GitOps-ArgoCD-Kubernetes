@@ -1,6 +1,6 @@
 # 🚀 GitOps on Kubernetes with ArgoCD: Declarative Continuous Delivery
 
-> A hands-on implementation of the GitOps workflow using **ArgoCD v3.6.1** on Kubernetes: a non-HA installation, CLI setup, application management through the UI and CLI, automated reconciliation, and a two-repository (application code and configuration) layout.
+> A hands-on implementation of the GitOps workflow using **ArgoCD v2.14.9** on Kubernetes: a non-HA installation, CLI setup, application management through the UI and CLI, automated reconciliation, and a two-repository (application code and configuration) layout.
 
 <img width="1678" height="1043" alt="Screenshot 2026-11-17 002324" src="https://github.com/user-attachments/assets/0c1c73db-e4b1-48bc-94f1-f65be8f6123a" />
 
@@ -44,7 +44,7 @@
 
 This project covers:
 
-- ✅ Installing a **non-HA ArgoCD v3.6.1** in the `argocd` namespace
+- ✅ Installing a **non-HA ArgoCD v2.14.9** in the `argocd` namespace
 - ✅ Inspecting ArgoCD internals (`argocd-cm` ConfigMap, `argocd-server` ports)
 - ✅ Exposing the ArgoCD UI by converting the `argocd-server` Service from `ClusterIP` to `NodePort` (HTTPS port **30334**)
 - ✅ Installing the **ArgoCD CLI v2.14.9**
